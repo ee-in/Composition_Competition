@@ -1,0 +1,96 @@
+composition-competition/
+├── README.md
+├── package.json
+├── next.config.js
+├── tailwind.config.js
+├── tsconfig.json
+├── vitest.config.ts
+├── .env.example
+├── .gitignore
+├── .eslintrc.json
+├── postcss.config.js
+├── public/
+│   ├── manifest.json
+│   ├── favicon.ico
+│   ├── icons/
+│   │   ├── icon-192x192.png
+│   │   ├── icon-512x512.png
+│   │   └── (other icon files)
+│   └── screenshots/
+├── src/
+│   ├── app/
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── competitions/
+│   │   │   └── [id]/
+│   │   │       └── page.tsx
+│   │   ├── auth/
+│   │   │   └── callback/
+│   │   │       └── page.tsx
+│   │   └── api/
+│   │       ├── auth/
+│   │       │   ├── magic-link/
+│   │       │   │   └── route.ts
+│   │       │   └── phone-otp/
+│   │       │       └── route.ts
+│   │       ├── manage-round/
+│   │       │   └── route.ts
+│   │       └── cast-vote/
+│   │           └── route.ts
+│   ├── components/
+│   │   ├── auth/
+│   │   │   ├── AuthProvider.tsx
+│   │   │   ├── AuthGuard.tsx
+│   │   │   ├── LoginForm.tsx
+│   │   │   └── ProfileSetup.tsx
+│   │   ├── ui/
+│   │   │   ├── Button.tsx
+│   │   │   ├── Input.tsx
+│   │   │   └── Modal.tsx
+│   │   ├── competition/
+│   │   │   ├── CompetitionCard.tsx
+│   │   │   ├── CreateCompetitionModal.tsx
+│   │   │   └── JoinCompetitionModal.tsx
+│   │   ├── round/
+│   │   │   ├── RoundCard.tsx
+│   │   │   └── CreateRoundModal.tsx
+│   │   ├── submission/
+│   │   │   ├── SubmissionCard.tsx
+│   │   │   └── SubmitSongModal.tsx
+│   │   └── providers/
+│   │       └── ReactQueryProvider.tsx
+│   ├── hooks/
+│   │   ├── useCompetitions.ts
+│   │   ├── useRounds.ts
+│   │   └── useSubmissions.ts
+│   ├── lib/
+│   │   ├── supabase/
+│   │   │   ├── client.ts
+│   │   │   └── server.ts
+│   │   └── utils.ts
+│   ├── types/
+│   │   └── database.ts
+│   └── test/
+│       ├── setup.ts
+│       └── components/
+├── supabase/
+│   ├── config.toml
+│   ├── migrations/
+│   │   └── 20241201000000_initial_secure_schema.sql
+│   └── functions/
+│       ├── _shared/
+│       │   ├── cors.ts
+│       │   ├── auth.ts
+│       │   └── rate-limit.ts
+│       ├── auth-magic-link/
+│       │   └── index.ts
+│       ├── auth-phone-otp/
+│       │   └── index.ts
+│       ├── cast-vote/
+│       │   └── index.ts
+│       └── manage-round/
+│           └── index.ts
+└── .github/
+    └── workflows/
+        └── ci.ymls
